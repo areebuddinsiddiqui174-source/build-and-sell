@@ -1,0 +1,14 @@
+interface:
+  display_name: Build and Sell Like an Engineer
+  short_description: Apply seven engineers’ lessons to your own product
+  default_prompt: Use $build-and-sell to find my biggest bottleneck, teach me one
+    principle and build a test I can run with a buyer today.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
